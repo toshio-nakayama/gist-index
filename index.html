@@ -3,6 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <title>Gist Index</title>
+    <style>
+      /* 背景を紺・文字を白に */
+      :root { color-scheme: dark; }
+      body {
+        margin: 0;
+        padding: 40px 20px;
+        background: #0a2540; /* 紺 */
+        color: #fff;         /* 白文字 */
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue",
+          Arial, "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+        line-height: 1.8;
+      }
+
+      /* 見出し */
+      h1 { margin: 0 0 16px; font-size: 28px; }
+
+      /* リンクは太字。背景が濃いので白にして可読性UP */
+      a {
+        color: #fff;
+        font-weight: 700;        /* bold */
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      a:visited { color: #e6e6ff; }
+      a:hover, a:focus { text-decoration-thickness: 3px; }
+
+      /* リンク間に余白（リスト全体に縦方向のgap） */
+      ul {
+        margin: 0;
+        padding-left: 1.25rem;   /* 既存の箇条書きスタイルを維持 */
+        display: flex;
+        flex-direction: column;
+        gap: 14px;               /* ← ここがリンク間の余白 */
+      }
+
+      /* スマホでの読みやすさ少しだけ */
+      @media (min-width: 720px) {
+        body { padding: 56px 32px; }
+        h1 { font-size: 32px; }
+      }
+    </style>
   </head>
 
   <body>
